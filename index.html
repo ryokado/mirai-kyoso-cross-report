@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>未来共創CROSS イベントレポート｜西日本シティ銀行 × F Ventures</title>
+<meta name="description" content="2026年12月1日、福岡・NCBホールで開催した「未来共創CROSS」のイベントレポート。AI活用、組織づくり、福岡の10年後をテーマにした3つのセッションと交流会の様子をお届けします。">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+
+  :root {
+    --night: #070918;
+    --navy: #1b2340;
+    --text-light: #565e78;
+    --border: #e8e6ee;
+    --bg-alt: #faf7f4;
+    --max-width: 780px;
+    --orange: #f26b1d;
+    --pink: #ea5070;
+    --yellow: #ffb21c;
+    --blue: #2a7de1;
+    --cyan: #1fb6d8;
+    --purple: #7b3fa0;
+    --grad: linear-gradient(to right, var(--purple), var(--blue), var(--cyan), var(--yellow), var(--orange), var(--pink));
+    --grad-warm: linear-gradient(100deg, var(--orange), var(--pink));
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans JP', "Hiragino Sans", sans-serif;
+    color: var(--navy);
+    background: #fff;
+    line-height: 1.9;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: anywhere;
+    line-break: strict;
+  }
+  img { max-width: 100%; }
+
+  /* ===== Hero ===== */
+  .hero { background: var(--night); }
+  .hero img { width: 100%; max-width: 1280px; height: auto; display: block; margin: 0 auto; }
+  .hero-lead-wrap { background: var(--night); color: #e9eaf4; padding: 36px 24px 48px; text-align: center; }
+  .report-tag {
+    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.24em;
+    padding: 5px 18px; border-radius: 999px; background: var(--grad-warm); color: #fff; margin-bottom: 18px;
+  }
+  h1 { font-size: 28px; font-weight: 900; line-height: 1.6; max-width: var(--max-width); margin: 0 auto 10px; }
+  .tagline { font-size: 15px; font-weight: 700; margin-bottom: 24px; }
+  .tagline em { font-style: normal; color: #ff8a4c; }
+  .hero-lead { max-width: var(--max-width); margin: 0 auto; font-size: 15px; line-height: 2; color: #c9cce0; text-align: left; }
+  .hero-meta { max-width: var(--max-width); margin: 18px auto 0; font-size: 13px; color: #9ea3c0; text-align: left; }
+
+  /* ===== Overview ===== */
+  .overview { max-width: var(--max-width); margin: 40px auto 28px; padding: 0 24px; }
+  .overview-card {
+    background: var(--bg-alt); border: 1px solid var(--border); border-radius: 16px; padding: 26px 30px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; position: relative; overflow: hidden;
+  }
+  .overview-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--grad); }
+  .overview-item .label { font-size: 12px; font-weight: 700; color: var(--orange); letter-spacing: 0.14em; margin-bottom: 6px; }
+  .overview-item .value { font-size: 15px; font-weight: 700; line-height: 1.6; }
+  .overview-item .sub { font-size: 12px; color: var(--text-light); line-height: 1.6; margin-top: 4px; }
+
+  /* ===== TOC ===== */
+  .toc { max-width: var(--max-width); margin: 0 auto 40px; padding: 0 24px; }
+  .toc-list { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .toc-chip {
+    display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700;
+    padding: 9px 18px; border-radius: 999px; color: var(--navy); text-decoration: none;
+    background: var(--tint); transition: transform .15s ease;
+  }
+  .toc-chip::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .toc-chip:hover { transform: translateY(-2px); }
+
+  /* ===== Article ===== */
+  .container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+  article { padding-bottom: 72px; }
+  h2 { font-size: 23px; font-weight: 900; line-height: 1.55; margin: 0 0 22px; display: flex; align-items: flex-start; gap: 14px; }
+  h2 .x { flex-shrink: 0; width: 26px; height: 26px; margin-top: 5px; position: relative; }
+  h2 .x::before, h2 .x::after { content: ""; position: absolute; left: 10px; top: -2px; width: 7px; height: 30px; border-radius: 2px; }
+  h2 .x::before { background: var(--orange); transform: rotate(45deg); }
+  h2 .x::after { background: var(--blue); transform: rotate(-45deg); mix-blend-mode: multiply; }
+  h3 { font-size: 17px; font-weight: 700; margin: 36px 0 12px; padding-left: 14px; border-left: 4px solid var(--c, var(--orange)); line-height: 1.6; }
+  p { margin-bottom: 20px; }
+  section { scroll-margin-top: 12px; }
+  .section-label {
+    display: inline-block; color: #fff; background: var(--c, var(--orange)); font-size: 11px; font-weight: 700;
+    padding: 4px 14px; border-radius: 999px; letter-spacing: 0.12em; margin-bottom: 12px;
+  }
+  .divider { height: 6px; border-radius: 3px; background: var(--grad); margin: 56px 0; }
+
+  /* ===== Photos ===== */
+  figure { margin: 36px 0; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 30px rgba(27,35,64,.13); background: var(--bg-alt); }
+  figure img { width: 100%; height: auto; display: block; }
+  figcaption { padding: 12px 16px; font-size: 13px; color: var(--text-light); text-align: center; line-height: 1.7; }
+  .photo-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 36px 0; align-items: start; }
+  .photo-duo figure { margin: 0; }
+  .photo-duo figcaption { font-size: 12px; padding: 10px 12px; }
+
+  /* ===== Data ===== */
+  .data-panel { background: var(--night); color: #fff; border-radius: 18px; padding: 32px 28px; margin: 28px 0; }
+  .big { text-align: center; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,.14); }
+  .big .k { font-size: 13px; letter-spacing: .14em; color: #aab0d0; }
+  .big .v { font-size: 78px; font-weight: 900; line-height: 1.2; background: var(--grad-warm); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .big .v small { font-size: 26px; }
+  .big .s { font-size: 13px; color: #aab0d0; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 24px; }
+  .stat { text-align: center; }
+  .stat .v { font-size: 28px; font-weight: 900; line-height: 1.3; color: var(--c); }
+  .stat .k { font-size: 12px; font-weight: 700; line-height: 1.5; }
+  .stat .s { font-size: 12px; color: #aab0d0; }
+  .bars { margin: 28px 0 8px; }
+  .bars h4 { font-size: 15px; margin-bottom: 14px; }
+  .bar { display: grid; grid-template-columns: 11.5em 1fr 8.5em; gap: 12px; align-items: center; font-size: 13px; padding: 5px 0; }
+  .bar .track { height: 10px; border-radius: 5px; background: #efecf2; overflow: hidden; }
+  .bar .fill { height: 100%; width: var(--w); background: var(--grad-warm); border-radius: 5px; }
+  .bar .num { text-align: right; color: var(--text-light); font-variant-numeric: tabular-nums; }
+  .note { font-size: 12px; color: var(--text-light); line-height: 1.7; }
+
+  /* ===== Speakers ===== */
+  .speakers { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 22px 0 30px; }
+  .speaker-card { background: var(--bg-alt); border: 1px solid var(--border); border-top: 3px solid var(--c); border-radius: 12px; padding: 15px 18px; }
+  .speaker-card .role { font-size: 11px; font-weight: 700; color: var(--c); letter-spacing: .08em; }
+  .speaker-card .name { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+  .speaker-card .org { font-size: 12px; color: var(--text-light); line-height: 1.7; }
+
+  /* ===== Quote ===== */
+  blockquote { background: var(--bg-alt); border-left: 4px solid var(--c, var(--orange)); border-radius: 0 12px 12px 0; padding: 18px 22px; margin: 22px 0; font-size: 15.5px; font-weight: 500; }
+  blockquote cite { display: block; margin-top: 8px; font-size: 13px; font-weight: 400; color: var(--text-light); font-style: normal; }
+
+  /* ===== Boxes ===== */
+  .highlight { padding: 3px; border-radius: 16px; background: var(--grad); margin: 32px 0; }
+  .highlight > div { background: #fff; border-radius: 13px; padding: 24px 26px; }
+  .highlight h4 { font-size: 13px; letter-spacing: .1em; color: var(--orange); margin-bottom: 10px; }
+  .highlight p { margin: 0; font-size: 15px; }
+  .voices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 24px 0 32px; }
+  .voice { border-radius: 14px; padding: 20px 18px; background: var(--tint); }
+  .voice .who { font-size: 12px; font-weight: 700; color: var(--c); margin-bottom: 8px; }
+  .voice p { font-size: 13.5px; margin: 0; line-height: 1.8; }
+
+  /* ===== Footer ===== */
+  .article-footer { background: var(--night); color: rgba(255,255,255,.85); padding: 44px 24px; text-align: center; }
+  .article-footer p { font-size: 13px; max-width: var(--max-width); margin: 0 auto; }
+  .article-footer .org-en { font-size: 11px; letter-spacing: .3em; color: rgba(255,255,255,.5); margin-top: 12px; }
+
+  @media (max-width: 640px) {
+    h1 { font-size: 21px; }
+    h2 { font-size: 19px; gap: 12px; }
+    h2 .x { margin-top: 2px; }
+    .tagline { font-size: 13.5px; }
+    .hero-lead-wrap { padding: 28px 20px 36px; }
+    .overview, .toc, .container { padding-left: 20px; padding-right: 20px; }
+    .overview-card, .speakers, .photo-duo, .voices { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: 1fr 1fr; row-gap: 22px; }
+    .big .v { font-size: 64px; }
+    .data-panel { padding: 26px 18px; }
+    .bar { grid-template-columns: 1fr auto; gap: 2px 10px; }
+    .bar .track { grid-column: 1 / -1; grid-row: 2; }
+    .divider { margin: 44px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div style="background:#ffb21c;color:#1b2340;font-size:13px;font-weight:700;text-align:center;padding:10px 16px;line-height:1.7">確認用ページです。内容は確認中のため、転載・共有はお控えください。</div>
+
+<header class="hero">
+  <img src="images/kv.jpg" width="2048" height="1075" alt="未来共創CROSS キービジュアル">
+</header>
+
+<div class="hero-lead-wrap">
+  <span class="report-tag">EVENT REPORT</span>
+  <h1>「未来共創CROSS」を福岡で開催<br>〜地域企業とスタートアップをつなぎ、共創を生む〜</h1>
+  <p class="tagline">一社の実践知を地域の力に変え、産業の興隆から<em>福岡・九州</em>を次の世代へ繋ぐ。</p>
+  <p class="hero-lead">2026年12月1日（火）、西日本シティ銀行とF Venturesは、博多駅前のNCBホールで「未来共創CROSS」を開催しました。会場には経営者・役員や管理職をはじめ197名が来場。「AI／DX」「人材」「地域」をテーマにした3つのセッションと、展示ブース、交流会を通じて、地域企業とスタートアップが交わる一日となりました。当日の様子をお届けします。</p>
+  <p class="hero-meta">共催：西日本シティ銀行 × F Ventures</p>
+</div>
+
+<div class="overview">
+  <div class="overview-card">
+    <div class="overview-item"><div class="label">DATE</div><div class="value">2026年12月1日（火）<br>15:00開演</div><div class="sub">受付 14:30／交流会 18:00〜19:30</div></div>
+    <div class="overview-item"><div class="label">VENUE</div><div class="value">NCBホール</div><div class="sub">西日本シティビル（博多駅前）</div></div>
+    <div class="overview-item"><div class="label">PARTICIPANTS</div><div class="value">来場 197名</div><div class="sub">福岡の経営者・意思決定者層を中心に</div></div>
+  </div>
+</div>
+
+<nav class="toc" aria-label="目次">
+  <div class="toc-list">
+    <a class="toc-chip" href="#data" style="--c:var(--purple);--tint:#f1e9f6">来場データ</a>
+    <a class="toc-chip" href="#part1" style="--c:var(--blue);--tint:#e7f0fc">AI／DX</a>
+    <a class="toc-chip" href="#part2" style="--c:var(--orange);--tint:#fdeee3">人材・組織</a>
+    <a class="toc-chip" href="#part3" style="--c:var(--pink);--tint:#fce8ed">地域</a>
+    <a class="toc-chip" href="#network" style="--c:var(--cyan);--tint:#e2f5f9">ブース・交流会</a>
+  </div>
+</nav>
+
+<div class="container">
+<article>
+
+<figure>
+  <img src="images/main.jpg" width="1600" height="1067" loading="lazy" alt="満席の客席の後方から見た、「未来共創CROSS」のロゴを映したスクリーンとステージ">
+  <figcaption>開演を待つNCBホールの会場</figcaption>
+</figure>
+
+<section>
+<h2><span class="x"></span>地域の経営層が集まった、初開催の「未来共創CROSS」</h2>
+<p>テーマは「地域企業とスタートアップをつなぎ、共創を生む」。AIの活用、組織づくり、そして福岡のこれから。地域で事業を営む企業が向き合っている問いを、実際に取り組んでいる経営者の言葉で共有する場として企画しました。</p>
+<p>開会の挨拶に立ったのは、F Venturesの両角将太。キーワードに挙げたのは「10年」でした。2016年にF Venturesを立ち上げてからの10年で起業しやすい環境が整ったことを振り返り、これからの10年は新しい形で九州をアップデートしていく必要があると述べました。</p>
+<p>そのうえで、福岡・九州の企業が向き合う変化として、AIで仕事のやり方が変わること、多くの地域で人口が減り人を増やすことが難しくなっていること、それでも次の世代に承継していくべき事業があることの三つを提示。「未来共創CROSS」という名前には、地元を長く支えてきた企業と、DXやAIに取り組むスタートアップを交わらせたいという思いを込めたと語りました。</p>
+<figure>
+  <img src="images/opening.jpg" width="1600" height="1067" loading="lazy" alt="「未来共創CROSS」のロゴを背に、ステージでマイクを持って話す両角将太">
+  <figcaption>開会挨拶の様子</figcaption>
+</figure>
+</section>
+
+<div class="divider"></div>
+
+<section id="data" style="--c:var(--purple)">
+<span class="section-label">ATTENDEES</span>
+<h2><span class="x"></span>数字で見る来場者</h2>
+<p>来場者は197名。組織区分では事業会社が半数を超え、役職では経営者・役員と管理職があわせて半数以上を占めました。金融機関、支援機関・経済団体、行政、大学など、地域を支える幅広い立場の方にもお越しいただきました。</p>
+<div class="data-panel">
+  <div class="big"><div class="k">来場者数</div><div class="v">197<small>名</small></div><div class="s">事前申込あり 189名＋当日参加 8名</div></div>
+  <div class="stats">
+    <div class="stat" style="--c:#6fb0ff"><div class="v">56.3%</div><div class="k">事業会社</div><div class="s">111名</div></div>
+    <div class="stat" style="--c:#4fd6ee"><div class="v">10.2%</div><div class="k">スタートアップ</div><div class="s">20名</div></div>
+    <div class="stat" style="--c:#ff8a4c"><div class="v">22.3%</div><div class="k">経営者・役員</div><div class="s">44名</div></div>
+    <div class="stat" style="--c:#ff7f9b"><div class="v">33.5%</div><div class="k">管理職</div><div class="s">66名</div></div>
+  </div>
+</div>
+<div class="bars">
+  <h4>来場者の組織区分</h4>
+  <div class="bar"><span>事業会社</span><span class="track"><span class="fill" style="display:block;--w:100%"></span></span><span class="num">111名・56.3%</span></div>
+  <div class="bar"><span>スタートアップ</span><span class="track"><span class="fill" style="display:block;--w:18%"></span></span><span class="num">20名・10.2%</span></div>
+  <div class="bar"><span>VC・投資</span><span class="track"><span class="fill" style="display:block;--w:12.6%"></span></span><span class="num">14名・7.1%</span></div>
+  <div class="bar"><span>支援機関・経済団体</span><span class="track"><span class="fill" style="display:block;--w:9.9%"></span></span><span class="num">11名・5.6%</span></div>
+  <div class="bar"><span>金融機関</span><span class="track"><span class="fill" style="display:block;--w:9.9%"></span></span><span class="num">11名・5.6%</span></div>
+  <div class="bar"><span>行政</span><span class="track"><span class="fill" style="display:block;--w:8.1%"></span></span><span class="num">9名・4.6%</span></div>
+  <div class="bar"><span>士業・コンサル・人材</span><span class="track"><span class="fill" style="display:block;--w:7.2%"></span></span><span class="num">8名・4.1%</span></div>
+  <div class="bar"><span>メディア・広告</span><span class="track"><span class="fill" style="display:block;--w:6.3%"></span></span><span class="num">7名・3.6%</span></div>
+  <div class="bar"><span>大学・研究機関・学生</span><span class="track"><span class="fill" style="display:block;--w:3.6%"></span></span><span class="num">4名・2.0%</span></div>
+  <div class="bar"><span>その他</span><span class="track"><span class="fill" style="display:block;--w:1.8%"></span></span><span class="num">2名・1.0%</span></div>
+</div>
+<p class="note">※比率は来場197名に対する割合。組織区分は社名からの推定です。</p>
+</section>
+
+<div class="divider"></div>
+
+<section id="part1" style="--c:var(--blue)">
+<span class="section-label">第1部｜AI／DX</span>
+<h2><span class="x"></span>地域企業のAI活用事例 〜まず触り、使いながら最適解を見つける〜</h2>
+<p>第1部は、地域企業のAI活用がテーマ。導入を決めたきっかけ、つまずいたところ、経営者自身がどう使っているかを、支援する側と導入する側の双方から語っていただきました。</p>
+<div class="speakers">
+  <div class="speaker-card"><div class="role">モデレーター</div><div class="name">鍋島 佑輔 氏</div><div class="org">イジゲングループ株式会社 代表取締役専務</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">西山 朝子 氏</div><div class="org">株式会社THA 代表取締役社長（AI社長）</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">水谷 崇 氏</div><div class="org">有限会社楽天地（元祖もつ鍋楽天地） 代表取締役</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">後藤 基文 氏</div><div class="org">株式会社welzo Biz Promotion Division 取締役</div></div>
+</div>
+<figure>
+  <img src="images/part1-stage.jpg" width="1600" height="1067" loading="lazy" alt="第1部の論点を映したスクリーンの前で、4名が椅子に座って議論している様子">
+  <figcaption>第1部「地域企業のAI活用事例」</figcaption>
+</figure>
+<p>冒頭で鍋島氏は、AIの使いどころとして業務の効率化、属人化の解消、これまで諦めていたことの実現の三つを整理。支援する側の西山氏、導入した側の水谷氏と後藤氏という異なる立場から、議論が進みました。</p>
+<h3>毎日の仕事に組み込む</h3>
+<p>楽天地が導入したのは、同社の企業理念や知識、社長の考えを学ばせた「AI水谷社長」です。社員が書く日々の記録に、社長に代わってAIが博多弁でフィードバックを返します。店舗や社員が増え、経営の考えが直接伝わりにくくなったことが背景にありました。新しいものはまず触り、失敗しながら合うやり方を探す。その姿勢が導入を後押ししたといいます。</p>
+<blockquote>「いけると思ったら51%でやる。まず触って、失敗しながら最適解を見つける」<cite>——水谷 崇 氏（楽天地）</cite></blockquote>
+<h3>ルールを決めて、使い始める</h3>
+<p>welzoで最初の壁になったのは、利用のルールが定まらないまま社員がAIを使っていたことでした。そこでまず最低限のルールを文章にし、使うサービスを絞ってスタート。利用の幅を広げる際には「社内の情報は入れない」という線を引き、役割に応じて使う道具を分けてきたことが紹介されました。</p>
+<blockquote>「ルールはまず決めればいい。使わないと、何に使えるかもわからない」<cite>——後藤 基文 氏（welzo）</cite></blockquote>
+<h3>「削る時間」より「増やしたい時間」</h3>
+<p>西山氏は、社員が安心して使えるように「何をしてはいけないか」よりも「こう使ってよい」を具体的に示すことを提案しました。さらに持ち帰ってほしいこととして挙げたのが、AI導入の目標の置き方です。業務をどれだけ削れたかではなく、自社にとって本当に増やしたい時間は何か。同社の場合、それはお客様と会う時間だといいます。</p>
+<blockquote>「AI導入のKPIを業務削減時間にするのをやめて、本当に増やしたい時間にしてほしい」<cite>——西山 朝子 氏（THA）</cite></blockquote>
+<div class="photo-duo">
+<figure>
+  <img src="images/part1-talk1.jpg" width="1600" height="1067" loading="lazy" alt="ステージで向かい合って話す登壇者2名">
+  <figcaption>意見を交わす登壇者</figcaption>
+</figure>
+<figure>
+  <img src="images/part1-talk2.jpg" width="1600" height="1067" loading="lazy" alt="マイクを手に話す登壇者と、耳を傾ける登壇者">
+  <figcaption>導入した企業の立場から語る</figcaption>
+</figure>
+</div>
+<figure>
+  <img src="images/part1-group.jpg" width="1600" height="1067" loading="lazy" alt="第1部のスクリーンを背に並ぶ4名の登壇者">
+  <figcaption>第1部の登壇者の皆さま</figcaption>
+</figure>
+</section>
+
+<div class="divider"></div>
+
+<section id="part2" style="--c:var(--orange)">
+<span class="section-label">第2部｜人材</span>
+<h2><span class="x"></span>成長する組織づくり 〜経営者の言葉と行動が、文化をつくる〜</h2>
+<p>第2部のテーマは、人と組織。理念の伝え方、働き方の制度、挑戦が生まれる空気づくりについて、地域で数百名規模の組織を率いる経営者の実践が語られました。</p>
+<div class="speakers">
+  <div class="speaker-card"><div class="role">モデレーター</div><div class="name">森 健志郎 氏</div><div class="org">株式会社Schoo／LoLLL株式会社 代表取締役社長 CEO</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">内山 賢一 氏</div><div class="org">悠悠ホールディングス株式会社 代表取締役社長</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">山本 正秀 氏</div><div class="org">株式会社やまやコミュニケーションズ 代表取締役社長</div></div>
+</div>
+<figure>
+  <img src="images/part2-stage.jpg" width="1600" height="1067" loading="lazy" alt="第2部の論点を映したスクリーンの前で議論する3名と、聞き入る来場者">
+  <figcaption>第2部「成長する組織づくり」</figcaption>
+</figure>
+<h3>受け継いだ思いを、自分の言葉に</h3>
+<p>25歳で父の会社の代表を引き継いだ内山氏は、就任後まもなく仲間の退職が続いた経験を率直に振り返りました。創業者が大事にしてきたものを大切にしながら、それを自分の中に落とし込み、自分の言葉で伝える。現在は外部の力も借りながら、理念を自分ごととして語れる「通訳者」を社内に増やしています。言葉にし、共感を生み、仕組みにする。共通の言葉があることで、日々のフィードバックもしやすくなるといいます。</p>
+<blockquote>「父の言葉をそのまま伝えても届かなかった。自分の言葉で語って初めて伝わった」<cite>——内山 賢一 氏（悠悠ホールディングス）</cite></blockquote>
+<h3>社長が先に動く、先に失敗する</h3>
+<p>山本氏の会社が大事にしているのは、まずやってみる挑戦の姿勢です。社長室を置かずに席を自由にするなど、肩書きや社歴の壁を取り払う一方、礼儀やマナーは大切にする。定年の70歳への引き上げ、子育て世代に合わせた柔軟な働き方、ジョブローテーションなど、できるところから変えてきた取り組みも紹介されました。挑戦を促すために、まず社長自身が失敗する姿を見せることも大切にしているといいます。</p>
+<blockquote>「社長が一番失敗して見せると、挑戦してもいいという空気が生まれる」<cite>——山本 正秀 氏（やまやコミュニケーションズ）</cite></blockquote>
+<p>モデレーターの森氏は、組織の文化づくりは経営者自身の向き合い方にかかっていると、議論を締めくくりました。</p>
+<blockquote>「文化づくりは、社長自身がそこに向き合い、自ら行動することに尽きる」<cite>——森 健志郎 氏（Schoo）</cite></blockquote>
+<div class="photo-duo">
+<figure>
+  <img src="images/part2-talk1.jpg" width="1600" height="1067" loading="lazy" alt="マイクを手に話す登壇者">
+  <figcaption>自社の取り組みを語る</figcaption>
+</figure>
+<figure>
+  <img src="images/part2-talk2.jpg" width="1600" height="1067" loading="lazy" alt="笑顔を交えて話す登壇者">
+  <figcaption>笑いも交えながら進んだ議論</figcaption>
+</figure>
+</div>
+<figure>
+  <img src="images/part2-group.jpg" width="1600" height="1067" loading="lazy" alt="「未来共創CROSS」のスクリーンを背に並ぶ3名の登壇者">
+  <figcaption>第2部の登壇者の皆さま</figcaption>
+</figure>
+</section>
+
+<div class="divider"></div>
+
+<section id="part3" style="--c:var(--pink)">
+<span class="section-label">第3部｜地域</span>
+<h2><span class="x"></span>福岡の10年後を、誰がつくるのか 〜地域企業とスタートアップが交わる番〜</h2>
+<p>最後のセッションは、福岡の未来がテーマ。起業、事業承継、投資、そして受け継がれてきた地場産業。異なる立場の4名が、この10年の変化とこれからの10年を語り合いました。モデレーターの三木氏は、プロバレーボールチームの経営再生を手がけたのち福岡に移り、事業承継の担い手を育てる学校を運営しています。</p>
+<div class="speakers">
+  <div class="speaker-card"><div class="role">モデレーター</div><div class="name">三木 智弘 氏</div><div class="org">株式会社NEO 代表取締役</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">下岡 純一郎 氏</div><div class="org">株式会社クアンド 代表取締役社長</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">両角 将太</div><div class="org">株式会社エフベンチャーズ 代表取締役</div></div>
+  <div class="speaker-card"><div class="role">登壇者</div><div class="name">行平 史門 氏</div><div class="org">田川産業株式会社 代表取締役（TAGAWA SHIKKUI LABS）</div></div>
+</div>
+<figure>
+  <img src="images/part3-stage.jpg" width="1600" height="1067" loading="lazy" alt="登壇者プロフィールを映したスクリーンの前で、4名が椅子に座って議論している様子">
+  <figcaption>第3部「福岡の10年後を、誰がつくるのか」</figcaption>
+</figure>
+<h3>エコシステムは一巡した</h3>
+<p>F Venturesの両角は、福岡では起業しやすい環境が整い、出資や買収といった動きも生まれて、スタートアップを取り巻く環境がこの10年でひと回りしたと指摘。人口減少を見据えて新規事業をつくりたい地域の企業から、出資や協業、M&amp;Aを通じてスタートアップと関わりたいという声が増えていることを紹介し、両者の間をつなぐ役割の大切さを語りました。</p>
+<blockquote>「この10年でエコシステムが一巡した。次は地域企業とスタートアップが交わる番」<cite>——両角 将太（F Ventures）</cite></blockquote>
+<h3>現場を持ち、テクノロジーを入れる</h3>
+<p>北九州の建設業の家に生まれた下岡氏は、建設業・製造業向けのAIやソフトウェアを開発するスタートアップを経営しながら、家業にも携わっています。紹介されたのは、後継者に悩む宮崎の建設会社をグループに迎え、テクノロジーで効率化した事例。1年で売上が約1.6倍になったといいます。AIで誰もが似たものを作れる時代だからこそ、現場を持つことが強みになるという見方を示しました。</p>
+<blockquote>「リアルな会社を持ち、そこにテクノロジーを入れる方が、これからの時代は強い」<cite>——下岡 純一郎 氏（クアンド）</cite></blockquote>
+<h3>地域で選ばれ続けるために</h3>
+<p>漆喰を手がける田川産業の行平氏は、西日本シティ銀行での勤務を経て家業に入った経歴の持ち主です。厳しい事業環境の中で海外に活路を求め、顧客の声をきっかけに自社の技術の新しい使い道を磨いてきました。地域の資源を使ってものづくりをする会社は簡単にはその土地を離れられない。だからこそ、そこで何をすべきかを考え続けてきたといいます。</p>
+<blockquote>「地域に残る会社は、そこで選ばれ続けるために何をすべきかを考えてきた」<cite>——行平 史門 氏（田川産業）</cite></blockquote>
+<figure>
+  <img src="images/part3-talk.jpg" width="1600" height="1067" loading="lazy" alt="マイクを手に笑顔で言葉を交わす第3部の登壇者">
+  <figcaption>それぞれの立場から福岡の未来を語る</figcaption>
+</figure>
+<figure>
+  <img src="images/part3-group.jpg" width="1600" height="1067" loading="lazy" alt="第3部のスクリーンを背に並ぶ4名の登壇者">
+  <figcaption>第3部の登壇者の皆さま</figcaption>
+</figure>
+<div class="highlight"><div>
+  <h4>3つのセッションから見えた、地域企業への示唆</h4>
+  <p>AIの活用も組織づくりも、成果を分けるのは「トップが自ら動き、日々の業務に組み込めるか」だということが、すべてのセッションに共通していました。そのうえで、人口減少と人手不足が進む九州では、事業承継やM&amp;A、協業を通じてスタートアップの技術と人材を取り込むことが、次の成長の鍵になります。</p>
+</div></div>
+</section>
+
+<div class="divider"></div>
+
+<section id="network" style="--c:var(--cyan)">
+<span class="section-label">BOOTH &amp; NETWORKING</span>
+<h2><span class="x"></span>展示ブースと交流会 〜その場で始まる対話〜</h2>
+<p>会場には展示ブースも並び、参加者が出展企業の担当者から直接話を聞く姿が見られました。</p>
+<figure>
+  <img src="images/booth-hall.jpg" width="1600" height="1067" loading="lazy" alt="出展企業のブースが壁沿いに並び、来場者が担当者と話している会場の様子">
+  <figcaption>展示ブースの様子</figcaption>
+</figure>
+<div class="photo-duo">
+<figure>
+  <img src="images/booth-visitor.jpg" width="1600" height="1067" loading="lazy" alt="法被姿の出展者が、笑顔で来場者に資料を案内している様子">
+  <figcaption>ブースで来場者を迎える出展者</figcaption>
+</figure>
+<figure>
+  <img src="images/booth-talk2.jpg" width="1600" height="1067" loading="lazy" alt="ブースの画面を指さしながら来場者に説明する出展者">
+  <figcaption>デモ画面を前にした説明</figcaption>
+</figure>
+</div>
+<p>セッション終了後は交流会へ。登壇者、経営者、スタートアップ、支援機関の方々が立場を越えて言葉を交わし、情報交換が続きました。</p>
+<figure>
+  <img src="images/networking-hall.jpg" width="1600" height="1067" loading="lazy" alt="多くの参加者がテーブルを囲んで歓談する交流会の会場全景">
+  <figcaption>交流会の様子</figcaption>
+</figure>
+<div class="photo-duo">
+<figure>
+  <img src="images/networking-table.jpg" width="1600" height="1067" loading="lazy" alt="テーブルを囲み、笑顔で言葉を交わす参加者">
+  <figcaption>テーブルを囲んでの交流</figcaption>
+</figure>
+<figure>
+  <img src="images/networking-talk.jpg" width="1600" height="1067" loading="lazy" alt="名刺入れを手に、向かい合って話す参加者">
+  <figcaption>立場を越えて広がる会話</figcaption>
+</figure>
+</div>
+<h3>参加者の声</h3>
+<div class="voices">
+  <div class="voice" style="--c:var(--blue);--tint:#e7f0fc"><div class="who">出展企業</div><p>「開始早々に銀行の方とつながり、紹介や連携の話まで進んだ。すぐに元が取れた」</p></div>
+  <div class="voice" style="--c:var(--orange);--tint:#fdeee3"><div class="who">地元企業の経営者</div><p>「同じ悩みを持つ経営者の実践が聞け、自社ですぐ試せるヒントが多かった」</p></div>
+  <div class="voice" style="--c:var(--pink);--tint:#fce8ed"><div class="who">参加企業</div><p>「普段は接点のないスタートアップと、交流会でそのまま話せた」</p></div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<h2><span class="x"></span>おわりに</h2>
+<p>セッションの締めくくりには、第3部でモデレーターを務めたNEOの三木智弘氏の挨拶に続き、西日本シティ銀行 法人ソリューション部 スタートアップ支援室長の井上喜文氏が閉会の挨拶を行いました。</p>
+<figure>
+  <img src="images/closing.jpg" width="1600" height="1067" loading="lazy" alt="「閉会挨拶」と氏名を映したスクリーンの前で話す井上喜文氏">
+  <figcaption>閉会挨拶の様子</figcaption>
+</figure>
+<p>AI、組織、地域。3つのテーマを通して見えてきたのは、経営者自らが一歩を踏み出し、その実践を分かち合うことの力でした。</p>
+<p>福岡のスタートアップの歩みがひと回りしたいま、次に問われるのは、地域企業とスタートアップがどう交わるか。西日本シティ銀行とF Venturesは、この日生まれた出会いが次の共創につながることを願っています。ご登壇・ご出展・ご来場いただいた皆さま、ありがとうございました。</p>
+</section>
+
+</article>
+</div>
+
+<footer class="article-footer">
+  <p>未来共創CROSS イベントレポート<br>共催：西日本シティ銀行 × F Ventures</p>
+  <p class="org-en">MIRAI KYOSO CROSS</p>
+</footer>
+
+</body>
+</html>
